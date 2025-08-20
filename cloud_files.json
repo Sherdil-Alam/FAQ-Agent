@@ -1,0 +1,54 @@
+[
+  {
+    "id": "file_01K33NXN4V9K1G1Q8DEWSBQVR8",
+    "accessPolicies": [],
+    "contentType": "text/plain; charset=utf-8",
+    "size": 1916,
+    "status": "indexing_completed",
+    "tags": {
+      "kbId": "kb-65557e5cc7",
+      "title": "company_faq.txt",
+      "source": "knowledge-base",
+      "modalities": "[\"text\"]"
+    },
+    "key": "kb-65557e5cc7/company_faq.txt",
+    "index": true,
+    "updatedAt": "2025-08-20T12:05:37.552Z"
+  },
+  {
+    "id": "file_01K2YJP626FHBZVSGZ7ZZ2K36G",
+    "accessPolicies": [
+      "public_content"
+    ],
+    "contentType": "application/json",
+    "size": 236,
+    "status": "upload_completed",
+    "tags": {
+      "source": "integration",
+      "system": "true",
+      "integrationName": "webchat",
+      "webchatConfigVersion": "1"
+    },
+    "key": "webchatConfig.json",
+    "index": false,
+    "updatedAt": "2025-08-18T12:32:54.612Z"
+  },
+  {
+    "id": "file_01K2YJP5DP4S13EJJHJ0B69M9M",
+    "accessPolicies": [
+      "public_content"
+    ],
+    "contentType": "application/javascript",
+    "size": 259,
+    "status": "upload_completed",
+    "tags": {
+      "source": "integration",
+      "system": "true",
+      "integrationName": "webchat",
+      "webchatInjectConfigVersion": "1"
+    },
+    "key": "webchatConfigInject.js",
+    "index": false,
+    "updatedAt": "2025-08-18T12:32:54.150Z"
+  }
+]
